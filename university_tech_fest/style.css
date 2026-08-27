@@ -1,0 +1,803 @@
+/* =========================
+   VARIABLES
+========================= */
+
+:root {
+    --black: #050816;
+    --dark: #0f172a;
+    --blue: #2563eb;
+    --cyan: #06b6d4;
+    --purple: #7c3aed;
+    --green: #10b981;
+    --red: #ef4444;
+    --amber: #f59e0b;
+
+    --white: #ffffff;
+    --muted: #94a3b8;
+    --border: #1e293b;
+
+    --shadow:
+        0 20px 50px rgba(0, 0, 0, .25);
+
+    --transition:
+        all .3s ease;
+}
+
+
+/* =========================
+   RESET
+========================= */
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family:
+        'Plus Jakarta Sans',
+        sans-serif;
+
+    background: var(--black);
+    color: white;
+
+    line-height: 1.6;
+}
+
+a {
+    color: inherit;
+    text-decoration: none;
+}
+
+
+/* =========================
+   NAVBAR
+========================= */
+
+.navbar {
+    height: 78px;
+
+    padding: 0 6%;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    background: rgba(5, 8, 22, .95);
+
+    border-bottom: 1px solid var(--border);
+
+    position: sticky;
+    top: 0;
+
+    z-index: 100;
+}
+
+.logo {
+    font-size: 1.5rem;
+    font-weight: 800;
+}
+
+.logo span {
+    color: var(--cyan);
+}
+
+.logo small {
+    margin-left: 5px;
+
+    color: var(--purple);
+
+    font-size: .7rem;
+}
+
+.nav-links {
+    display: flex;
+    gap: 30px;
+}
+
+.nav-links a {
+    color: var(--muted);
+
+    font-size: .85rem;
+    font-weight: 600;
+
+    transition: var(--transition);
+}
+
+.nav-links a:hover {
+    color: white;
+}
+
+.nav-register {
+    padding: 10px 18px;
+
+    border: 1px solid var(--cyan);
+    border-radius: 7px;
+
+    color: var(--cyan);
+
+    font-size: .8rem;
+    font-weight: 700;
+
+    transition: var(--transition);
+}
+
+.nav-register:hover {
+    background: var(--cyan);
+    color: var(--black);
+}
+
+
+/* =========================
+   HERO
+========================= */
+
+.hero {
+    min-height: 720px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    padding: 80px 6%;
+
+    background:
+        radial-gradient(
+            circle at 50% 30%,
+            rgba(37, 99, 235, .35),
+            transparent 40%
+        ),
+        radial-gradient(
+            circle at 80% 70%,
+            rgba(124, 58, 237, .25),
+            transparent 35%
+        ),
+        var(--black);
+
+    text-align: center;
+}
+
+.hero-content {
+    max-width: 1000px;
+}
+
+.event-label {
+    color: var(--cyan);
+
+    font-size: .75rem;
+    font-weight: 800;
+
+    letter-spacing: 3px;
+}
+
+.hero h1 {
+    margin: 20px 0;
+
+    font-size: clamp(4rem, 10vw, 8rem);
+
+    line-height: .9;
+
+    letter-spacing: -5px;
+}
+
+.hero h1 span {
+    display: block;
+
+    background:
+        linear-gradient(
+            90deg,
+            var(--cyan),
+            #60a5fa,
+            var(--purple)
+        );
+
+    background-clip: text;
+    -webkit-background-clip: text;
+
+    color: transparent;
+}
+
+.hero p {
+    color: var(--muted);
+
+    font-size: 1.05rem;
+}
+
+.event-date {
+    margin-top: 25px;
+
+    font-weight: 800;
+
+    letter-spacing: 2px;
+}
+
+
+/* =========================
+   COUNTDOWN
+========================= */
+
+.countdown {
+    margin: 40px 0;
+
+    display: flex;
+
+    justify-content: center;
+
+    gap: 20px;
+}
+
+.time-box {
+    min-width: 110px;
+
+    padding: 18px;
+
+    background: rgba(15, 23, 42, .8);
+
+    border: 1px solid #334155;
+
+    border-radius: 12px;
+
+    box-shadow: var(--shadow);
+}
+
+.time-box strong {
+    display: block;
+
+    font-size: 2.3rem;
+
+    line-height: 1;
+
+    color: white;
+}
+
+.time-box span {
+    display: block;
+
+    margin-top: 8px;
+
+    color: var(--muted);
+
+    font-size: .7rem;
+
+    text-transform: uppercase;
+}
+
+
+/* =========================
+   HERO BUTTON
+========================= */
+
+.hero-button {
+    display: inline-block;
+
+    padding: 14px 25px;
+
+    background: white;
+    color: var(--black);
+
+    border-radius: 8px;
+
+    font-weight: 800;
+
+    transition: var(--transition);
+}
+
+.hero-button:hover {
+    transform: translateY(-4px);
+
+    box-shadow:
+        0 10px 30px
+        rgba(6, 182, 212, .25);
+}
+
+
+/* =========================
+   SECTIONS
+========================= */
+
+.section {
+    padding: 100px 0;
+}
+
+.container {
+    width: min(1150px, 90%);
+    margin: auto;
+}
+
+.section-heading {
+    margin-bottom: 40px;
+}
+
+.section-heading span {
+    color: var(--cyan);
+
+    font-size: .75rem;
+    font-weight: 800;
+
+    letter-spacing: 2px;
+}
+
+.section-heading h2 {
+    max-width: 700px;
+
+    margin-top: 10px;
+
+    font-size: clamp(2rem, 4vw, 3.5rem);
+
+    line-height: 1.15;
+}
+
+
+/* =========================
+   EVENT DESCRIPTION
+========================= */
+
+.event-description {
+    padding: 35px;
+
+    background:
+        linear-gradient(
+            135deg,
+            #0f172a,
+            #111827
+        );
+
+    border: 1px solid var(--border);
+
+    border-radius: 18px;
+
+    display: flow-root;
+
+    box-shadow: var(--shadow);
+}
+
+.event-description img {
+    float: left;
+
+    width: 45%;
+
+    margin: 0 30px 20px 0;
+
+    border-radius: 12px;
+}
+
+.event-description p {
+    margin-bottom: 20px;
+
+    color: var(--muted);
+
+    font-size: .95rem;
+}
+
+
+/* =========================
+   SCHEDULE
+========================= */
+
+.schedule-section {
+    background: #080b18;
+}
+
+.schedule-grid {
+    display: grid;
+
+    grid-template-columns:
+        140px 1fr 180px;
+
+    gap: 2px;
+
+    background: var(--border);
+
+    border: 1px solid var(--border);
+}
+
+.schedule-header {
+    padding: 16px;
+
+    background: #172033;
+
+    color: var(--cyan);
+
+    font-size: .7rem;
+    font-weight: 800;
+}
+
+.schedule-item {
+    min-height: 120px;
+
+    padding: 22px;
+
+    background: #0b1120;
+
+    color: var(--muted);
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.schedule-item strong {
+    color: white;
+}
+
+.schedule-item span {
+    font-size: .7rem;
+}
+
+.event-card {
+    position: relative;
+
+    overflow: hidden;
+
+    transition: var(--transition);
+}
+
+.event-card:hover {
+    background: #111b30;
+}
+
+.event-card h3 {
+    margin-top: 18px;
+
+    color: white;
+
+    font-size: 1rem;
+}
+
+.event-card p {
+    margin-top: 5px;
+
+    font-size: .75rem;
+}
+
+.event-card small {
+    margin-top: 5px;
+
+    color: #64748b;
+}
+
+
+/* =========================
+   ABSOLUTE BADGES
+========================= */
+
+.event-badge {
+    position: absolute;
+
+    top: 12px;
+    right: 12px;
+
+    padding: 5px 9px;
+
+    border-radius: 50px;
+
+    font-size: .6rem;
+    font-weight: 800;
+}
+
+.keynote {
+    background: var(--purple);
+    color: white;
+}
+
+.robotics {
+    background: var(--cyan);
+    color: var(--black);
+}
+
+.hackathon {
+    background: var(--amber);
+    color: var(--black);
+}
+
+.cybersecurity {
+    background: var(--red);
+    color: white;
+}
+
+
+/* =========================
+   SPEAKERS
+========================= */
+
+.speaker-grid {
+    display: grid;
+
+    grid-template-columns:
+        repeat(auto-fit, minmax(220px, 1fr));
+
+    gap: 24px;
+}
+
+.speaker-card {
+    background: #0f172a;
+
+    border: 1px solid var(--border);
+
+    border-radius: 14px;
+
+    overflow: hidden;
+
+    transition: var(--transition);
+}
+
+.speaker-card:hover {
+    transform: translateY(-7px);
+
+    border-color: #334155;
+
+    box-shadow: var(--shadow);
+}
+
+.speaker-image {
+    height: 270px;
+
+    overflow: hidden;
+}
+
+.speaker-image img {
+    width: 100%;
+    height: 100%;
+
+    object-fit: cover;
+
+    transition: transform .5s ease;
+}
+
+.speaker-card:hover img {
+    transform: scale(1.05);
+}
+
+.speaker-info {
+    padding: 22px;
+}
+
+.speaker-info > span {
+    color: var(--cyan);
+
+    font-size: .65rem;
+    font-weight: 800;
+}
+
+.speaker-info h3 {
+    margin-top: 7px;
+
+    font-size: 1.15rem;
+}
+
+.speaker-info p {
+    color: var(--muted);
+
+    font-size: .75rem;
+}
+
+.speaker-info strong {
+    display: block;
+
+    margin-top: 15px;
+
+    color: #cbd5e1;
+
+    font-size: .75rem;
+}
+
+
+/* =========================
+   VENUE
+========================= */
+
+.venue-section {
+    padding: 50px 0 100px;
+}
+
+.venue-card {
+    padding: 40px;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    background:
+        linear-gradient(
+            135deg,
+            #111827,
+            #172554
+        );
+
+    border: 1px solid #334155;
+
+    border-radius: 18px;
+}
+
+.venue-card > div:first-child > span {
+    color: var(--cyan);
+
+    font-size: .7rem;
+    font-weight: 800;
+}
+
+.venue-card h2 {
+    margin: 8px 0;
+}
+
+.venue-card p {
+    color: var(--muted);
+}
+
+.venue-icon {
+    font-size: 4rem;
+}
+
+
+/* =========================
+   FOOTER
+========================= */
+
+footer {
+    background: #020617;
+}
+
+.footer-content {
+    width: min(1150px, 90%);
+    margin: auto;
+
+    padding: 60px 0;
+
+    display: grid;
+
+    grid-template-columns:
+        2fr 1fr 1fr;
+
+    gap: 50px;
+}
+
+.footer-content h2 span {
+    color: var(--cyan);
+}
+
+.footer-content h4 {
+    margin-bottom: 12px;
+}
+
+.footer-content p,
+.footer-content a {
+    display: block;
+
+    margin: 6px 0;
+
+    color: #64748b;
+
+    font-size: .8rem;
+}
+
+.footer-content a:hover {
+    color: white;
+}
+
+.copyright {
+    padding: 18px;
+
+    border-top: 1px solid var(--border);
+
+    text-align: center;
+
+    color: #475569;
+
+    font-size: .7rem;
+}
+
+
+/* =========================
+   FIXED REGISTER BUTTON
+========================= */
+
+.floating-register {
+    position: fixed;
+
+    right: 28px;
+    bottom: 28px;
+
+    z-index: 1000;
+
+    padding: 14px 22px;
+
+    background:
+        linear-gradient(
+            135deg,
+            var(--cyan),
+            var(--blue)
+        );
+
+    color: white;
+
+    border-radius: 50px;
+
+    font-size: .8rem;
+    font-weight: 800;
+
+    box-shadow:
+        0 10px 35px
+        rgba(6, 182, 212, .35);
+
+    transition: var(--transition);
+}
+
+.floating-register:hover {
+    transform: translateY(-5px) scale(1.03);
+}
+
+
+/* =========================
+   RESPONSIVE
+========================= */
+
+@media (max-width: 768px) {
+
+    .nav-links {
+        display: none;
+    }
+
+    .nav-register {
+        display: none;
+    }
+
+    .hero {
+        min-height: 650px;
+    }
+
+    .hero h1 {
+        font-size: 4rem;
+        letter-spacing: -3px;
+    }
+
+    .countdown {
+        gap: 8px;
+    }
+
+    .time-box {
+        min-width: 70px;
+        padding: 14px 8px;
+    }
+
+    .time-box strong {
+        font-size: 1.5rem;
+    }
+
+    .schedule-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .schedule-header {
+        display: none;
+    }
+
+    .schedule-item {
+        min-height: auto;
+    }
+
+    .event-description img {
+        float: none;
+        width: 100%;
+        margin: 0 0 25px;
+    }
+
+    .venue-card {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 20px;
+    }
+
+    .footer-content {
+        grid-template-columns: 1fr;
+    }
+
+    .floating-register {
+        right: 15px;
+        bottom: 15px;
+    }
+}

@@ -1,0 +1,553 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Faculty Directory | University Portal</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+    <!-- ================= HEADER ================= -->
+    <header class="header">
+
+        <div class="logo">
+            <span class="logo-main">BUP</span>
+            <span class="logo-sub">Faculty Directory</span>
+        </div>
+
+        <nav class="navbar">
+            <a href="#" class="active">Home</a>
+            <a href="#faculty">Faculty</a>
+            <a href="#research">Research</a>
+            <a href="#contact">Contact</a>
+        </nav>
+
+        <button class="menu-btn">☰</button>
+
+    </header>
+
+
+    <!-- ================= HERO ================= -->
+    <section class="hero">
+
+        <div class="hero-content">
+
+            <span class="eyebrow">ACADEMIC COMMUNITY</span>
+
+            <h1>
+                Meet Our
+                <span>Faculty</span>
+            </h1>
+
+            <p>
+                Explore our distinguished faculty members, their academic
+                expertise, research interests, and contributions to education
+                and innovation.
+            </p>
+
+            <div class="search-area">
+
+                <div class="search-box">
+                    <span>🔍</span>
+                    <input
+                        type="text"
+                        id="facultySearch"
+                        placeholder="Search faculty by name, department..."
+                    >
+                </div>
+
+                <select id="designationFilter">
+                    <option value="all">All Designations</option>
+                    <option value="Professor">Professor</option>
+                    <option value="Associate Professor">Associate Professor</option>
+                    <option value="Assistant Professor">Assistant Professor</option>
+                    <option value="Lecturer">Lecturer</option>
+                </select>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- ================= FACULTY SECTION ================= -->
+    <main class="container">
+
+        <section id="faculty" class="faculty-section">
+
+            <div class="section-heading">
+
+                <div>
+                    <span class="section-label">OUR FACULTY</span>
+                    <h2>Department Faculty</h2>
+                </div>
+
+                <p>
+                    Dedicated educators and researchers shaping the next
+                    generation of technology professionals.
+                </p>
+
+            </div>
+
+
+            <!-- Faculty Grid -->
+            <div class="faculty-grid" id="facultyGrid">
+
+
+                <!-- Faculty 1 -->
+                <article class="faculty-card" data-name="Dr. Ahmed Rahman" data-designation="Professor">
+
+                    <div class="hod-badge">
+                        ★ Head of Department
+                    </div>
+
+                    <div class="faculty-image">
+                        <img
+                            src="https://randomuser.me/api/portraits/men/32.jpg"
+                            alt="Dr. Ahmed Rahman"
+                        >
+                    </div>
+
+                    <div class="faculty-info">
+
+                        <span class="faculty-id">ICE • 001</span>
+
+                        <h3>Dr. Ahmed Rahman</h3>
+
+                        <p class="designation">
+                            Professor & Head of Department
+                        </p>
+
+                        <p class="interest">
+                            Artificial Intelligence, Robotics, Machine Learning
+                        </p>
+
+                        <div class="contact-info">
+                            <p>✉ ahmed.rahman@university.edu</p>
+                            <p>▣ Room 401, Academic Building</p>
+                        </div>
+
+                        <a href="#" class="profile-btn">
+                            View Profile →
+                        </a>
+
+                    </div>
+
+                </article>
+
+
+                <!-- Faculty 2 -->
+                <article class="faculty-card" data-name="Dr. Sara Ahmed" data-designation="Professor">
+
+                    <div class="faculty-image">
+                        <img
+                            src="https://randomuser.me/api/portraits/women/44.jpg"
+                            alt="Dr. Sara Ahmed"
+                        >
+                    </div>
+
+                    <div class="faculty-info">
+
+                        <span class="faculty-id">ICE • 002</span>
+
+                        <h3>Dr. Sara Ahmed</h3>
+
+                        <p class="designation">
+                            Professor
+                        </p>
+
+                        <p class="interest">
+                            Signal Processing, Wireless Communication
+                        </p>
+
+                        <div class="contact-info">
+                            <p>✉ sara.ahmed@university.edu</p>
+                            <p>▣ Room 402, Academic Building</p>
+                        </div>
+
+                        <a href="#" class="profile-btn">
+                            View Profile →
+                        </a>
+
+                    </div>
+
+                </article>
+
+
+                <!-- Faculty 3 -->
+                <article class="faculty-card" data-name="Dr. Tanvir Hasan" data-designation="Associate Professor">
+
+                    <div class="faculty-image">
+                        <img
+                            src="https://randomuser.me/api/portraits/men/45.jpg"
+                            alt="Dr. Tanvir Hasan"
+                        >
+                    </div>
+
+                    <div class="faculty-info">
+
+                        <span class="faculty-id">ICE • 003</span>
+
+                        <h3>Dr. Tanvir Hasan</h3>
+
+                        <p class="designation">
+                            Associate Professor
+                        </p>
+
+                        <p class="interest">
+                            Computer Networks, Cybersecurity, IoT
+                        </p>
+
+                        <div class="contact-info">
+                            <p>✉ tanvir.hasan@university.edu</p>
+                            <p>▣ Room 403, Academic Building</p>
+                        </div>
+
+                        <a href="#" class="profile-btn">
+                            View Profile →
+                        </a>
+
+                    </div>
+
+                </article>
+
+
+                <!-- Faculty 4 -->
+                <article class="faculty-card" data-name="Dr. Nadia Islam" data-designation="Associate Professor">
+
+                    <div class="faculty-image">
+                        <img
+                            src="https://randomuser.me/api/portraits/women/65.jpg"
+                            alt="Dr. Nadia Islam"
+                        >
+                    </div>
+
+                    <div class="faculty-info">
+
+                        <span class="faculty-id">ICE • 004</span>
+
+                        <h3>Dr. Nadia Islam</h3>
+
+                        <p class="designation">
+                            Associate Professor
+                        </p>
+
+                        <p class="interest">
+                            Embedded Systems, Robotics, Automation
+                        </p>
+
+                        <div class="contact-info">
+                            <p>✉ nadia.islam@university.edu</p>
+                            <p>▣ Room 404, Academic Building</p>
+                        </div>
+
+                        <a href="#" class="profile-btn">
+                            View Profile →
+                        </a>
+
+                    </div>
+
+                </article>
+
+
+                <!-- Faculty 5 -->
+                <article class="faculty-card" data-name="Dr. Fahim Chowdhury" data-designation="Assistant Professor">
+
+                    <div class="faculty-image">
+                        <img
+                            src="https://randomuser.me/api/portraits/men/52.jpg"
+                            alt="Dr. Fahim Chowdhury"
+                        >
+                    </div>
+
+                    <div class="faculty-info">
+
+                        <span class="faculty-id">ICE • 005</span>
+
+                        <h3>Dr. Fahim Chowdhury</h3>
+
+                        <p class="designation">
+                            Assistant Professor
+                        </p>
+
+                        <p class="interest">
+                            Cloud Computing, Distributed Systems
+                        </p>
+
+                        <div class="contact-info">
+                            <p>✉ fahim.chowdhury@university.edu</p>
+                            <p>▣ Room 405, Academic Building</p>
+                        </div>
+
+                        <a href="#" class="profile-btn">
+                            View Profile →
+                        </a>
+
+                    </div>
+
+                </article>
+
+
+                <!-- Faculty 6 -->
+                <article class="faculty-card" data-name="Dr. Mehedi Karim" data-designation="Assistant Professor">
+
+                    <div class="faculty-image">
+                        <img
+                            src="https://randomuser.me/api/portraits/men/68.jpg"
+                            alt="Dr. Mehedi Karim"
+                        >
+                    </div>
+
+                    <div class="faculty-info">
+
+                        <span class="faculty-id">ICE • 006</span>
+
+                        <h3>Dr. Mehedi Karim</h3>
+
+                        <p class="designation">
+                            Assistant Professor
+                        </p>
+
+                        <p class="interest">
+                            Artificial Intelligence, Computer Vision
+                        </p>
+
+                        <div class="contact-info">
+                            <p>✉ mehedi.karim@university.edu</p>
+                            <p>▣ Room 406, Academic Building</p>
+                        </div>
+
+                        <a href="#" class="profile-btn">
+                            View Profile →
+                        </a>
+
+                    </div>
+
+                </article>
+
+
+                <!-- Faculty 7 -->
+                <article class="faculty-card" data-name="Nusrat Jahan" data-designation="Lecturer">
+
+                    <div class="faculty-image">
+                        <img
+                            src="https://randomuser.me/api/portraits/women/33.jpg"
+                            alt="Nusrat Jahan"
+                        >
+                    </div>
+
+                    <div class="faculty-info">
+
+                        <span class="faculty-id">ICE • 007</span>
+
+                        <h3>Nusrat Jahan</h3>
+
+                        <p class="designation">
+                            Lecturer
+                        </p>
+
+                        <p class="interest">
+                            Software Engineering, Web Technology
+                        </p>
+
+                        <div class="contact-info">
+                            <p>✉ nusrat.jahan@university.edu</p>
+                            <p>▣ Room 407, Academic Building</p>
+                        </div>
+
+                        <a href="#" class="profile-btn">
+                            View Profile →
+                        </a>
+
+                    </div>
+
+                </article>
+
+
+                <!-- Faculty 8 -->
+                <article class="faculty-card" data-name="Arif Hossain" data-designation="Lecturer">
+
+                    <div class="faculty-image">
+                        <img
+                            src="https://randomuser.me/api/portraits/men/75.jpg"
+                            alt="Arif Hossain"
+                        >
+                    </div>
+
+                    <div class="faculty-info">
+
+                        <span class="faculty-id">ICE • 008</span>
+
+                        <h3>Arif Hossain</h3>
+
+                        <p class="designation">
+                            Lecturer
+                        </p>
+
+                        <p class="interest">
+                            Database Systems, Data Science
+                        </p>
+
+                        <div class="contact-info">
+                            <p>✉ arif.hossain@university.edu</p>
+                            <p>▣ Room 408, Academic Building</p>
+                        </div>
+
+                        <a href="#" class="profile-btn">
+                            View Profile →
+                        </a>
+
+                    </div>
+
+                </article>
+
+            </div>
+
+        </section>
+
+
+        <!-- ================= RESEARCH ================= -->
+        <section id="research" class="research-section">
+
+            <div class="section-heading">
+                <div>
+                    <span class="section-label">RESEARCH</span>
+                    <h2>Research Interests</h2>
+                </div>
+            </div>
+
+
+            <div class="research-grid">
+
+                <div class="research-card">
+                    <div class="research-icon">🤖</div>
+                    <h3>AI & Robotics</h3>
+                    <p>
+                        Intelligent systems, autonomous robots,
+                        machine learning and computer vision.
+                    </p>
+                </div>
+
+                <div class="research-card">
+                    <div class="research-icon">🔐</div>
+                    <h3>Cybersecurity</h3>
+                    <p>
+                        Network security, threat detection,
+                        cryptography and secure systems.
+                    </p>
+                </div>
+
+                <div class="research-card">
+                    <div class="research-icon">📡</div>
+                    <h3>Signal Processing</h3>
+                    <p>
+                        Digital signal processing, wireless
+                        communication and advanced filtering.
+                    </p>
+                </div>
+
+                <div class="research-card">
+                    <div class="research-icon">🌐</div>
+                    <h3>IoT & Networks</h3>
+                    <p>
+                        Internet of Things, sensor networks,
+                        cloud systems and edge computing.
+                    </p>
+                </div>
+
+                <div class="research-card">
+                    <div class="research-icon">⚙️</div>
+                    <h3>Embedded Systems</h3>
+                    <p>
+                        Microcontrollers, automation, robotics
+                        and intelligent embedded devices.
+                    </p>
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <!-- ================= FOOTER ================= -->
+    <footer id="contact">
+
+        <div class="footer-content">
+
+            <div>
+                <h3>BUP Faculty Directory</h3>
+                <p>
+                    Connecting students with educators,
+                    researchers and academic experts.
+                </p>
+            </div>
+
+            <div>
+                <h4>Quick Links</h4>
+                <a href="#faculty">Faculty</a>
+                <a href="#research">Research</a>
+                <a href="#">Departments</a>
+            </div>
+
+            <div>
+                <h4>Contact</h4>
+                <p>faculty@university.edu</p>
+                <p>Academic Building, Dhaka</p>
+            </div>
+
+        </div>
+
+        <div class="copyright">
+            © 2026 University Faculty Directory. All Rights Reserved.
+        </div>
+
+    </footer>
+
+
+    <!-- ================= SEARCH SCRIPT ================= -->
+    <script>
+
+        const searchInput = document.getElementById("facultySearch");
+        const filter = document.getElementById("designationFilter");
+        const cards = document.querySelectorAll(".faculty-card");
+
+        function filterFaculty() {
+
+            const searchText = searchInput.value.toLowerCase();
+            const designation = filter.value;
+
+            cards.forEach(card => {
+
+                const name = card.dataset.name.toLowerCase();
+                const cardDesignation = card.dataset.designation;
+
+                const matchesSearch = name.includes(searchText);
+                const matchesDesignation =
+                    designation === "all" ||
+                    cardDesignation === designation;
+
+                card.style.display =
+                    matchesSearch && matchesDesignation
+                    ? "block"
+                    : "none";
+
+            });
+
+        }
+
+        searchInput.addEventListener("input", filterFaculty);
+        filter.addEventListener("change", filterFaculty);
+
+    </script>
+
+</body>
+</html>

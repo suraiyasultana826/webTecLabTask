@@ -1,0 +1,622 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>LearnHub | Online Courses</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"
+        rel="stylesheet"
+    >
+
+</head>
+
+<body>
+
+    <!-- ================= NAVBAR ================= -->
+
+    <header class="navbar">
+
+        <a href="#" class="logo">
+            <span>Learn</span>Hub
+        </a>
+
+        <nav class="nav-links">
+            <a href="#" class="active">Home</a>
+            <a href="#courses">Courses</a>
+            <a href="#categories">Categories</a>
+            <a href="#about">About</a>
+        </nav>
+
+        <div class="nav-actions">
+            <button class="login-btn">Log In</button>
+            <button class="signup-btn">Get Started</button>
+        </div>
+
+    </header>
+
+
+    <!-- ================= HERO ================= -->
+
+    <section class="hero">
+
+        <div class="hero-content">
+
+            <span class="hero-label">LEARN • BUILD • GROW</span>
+
+            <h1>
+                Learn skills that
+                <span>move you forward.</span>
+            </h1>
+
+            <p>
+                Explore practical courses designed by industry experts
+                and transform your ideas into real-world skills.
+            </p>
+
+
+            <!-- Search -->
+
+            <div class="course-search">
+
+                <span>🔍</span>
+
+                <input
+                    type="text"
+                    id="courseSearch"
+                    placeholder="What do you want to learn?"
+                >
+
+                <button onclick="searchCourses()">
+                    Search
+                </button>
+
+            </div>
+
+
+            <!-- Filter Pills -->
+
+            <div class="filter-pills">
+
+                <button class="filter active" data-category="all">
+                    All Courses
+                </button>
+
+                <button class="filter" data-category="Programming">
+                    Programming
+                </button>
+
+                <button class="filter" data-category="AI">
+                    AI & ML
+                </button>
+
+                <button class="filter" data-category="Cybersecurity">
+                    Cybersecurity
+                </button>
+
+                <button class="filter" data-category="Robotics">
+                    Robotics
+                </button>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- ================= COURSE CATALOG ================= -->
+
+    <main class="container">
+
+        <section id="courses" class="courses-section">
+
+            <div class="section-header">
+
+                <div>
+                    <span class="section-label">COURSE CATALOG</span>
+                    <h2>Popular courses</h2>
+                </div>
+
+                <p>
+                    Learn from carefully structured courses
+                    created for modern technology careers.
+                </p>
+
+            </div>
+
+
+            <div class="course-grid" id="courseGrid">
+
+
+                <!-- COURSE 1 -->
+
+                <article class="course-card" data-category="Programming">
+
+                    <div class="course-image">
+
+                        <span class="popular">POPULAR</span>
+
+                        <img
+                            src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?auto=format&fit=crop&w=800&q=80"
+                            alt="Web Development"
+                        >
+
+                    </div>
+
+                    <div class="course-content">
+
+                        <span class="category">Programming</span>
+
+                        <h3>Modern Web Development</h3>
+
+                        <p class="instructor">
+                            By Daniel Carter
+                        </p>
+
+                        <div class="course-meta">
+                            <span>⏱ 8 Weeks</span>
+                            <span>★ 4.9</span>
+                        </div>
+
+                        <div class="course-bottom">
+                            <strong>$49</strong>
+                            <button>Enroll Now</button>
+                        </div>
+
+                    </div>
+
+                </article>
+
+
+                <!-- COURSE 2 -->
+
+                <article class="course-card" data-category="AI">
+
+                    <div class="course-image">
+
+                        <span class="popular">BESTSELLER</span>
+
+                        <img
+                            src="https://images.unsplash.com/photo-1555255707-c07966088b7b?auto=format&fit=crop&w=800&q=80"
+                            alt="Artificial Intelligence"
+                        >
+
+                    </div>
+
+                    <div class="course-content">
+
+                        <span class="category">AI & ML</span>
+
+                        <h3>Artificial Intelligence Fundamentals</h3>
+
+                        <p class="instructor">
+                            By Dr. Sophia Williams
+                        </p>
+
+                        <div class="course-meta">
+                            <span>⏱ 10 Weeks</span>
+                            <span>★ 4.9</span>
+                        </div>
+
+                        <div class="course-bottom">
+                            <strong>$59</strong>
+                            <button>Enroll Now</button>
+                        </div>
+
+                    </div>
+
+                </article>
+
+
+                <!-- COURSE 3 -->
+
+                <article class="course-card" data-category="Cybersecurity">
+
+                    <div class="course-image">
+
+                        <img
+                            src="https://images.unsplash.com/photo-1563013544-824ae1b704d3?auto=format&fit=crop&w=800&q=80"
+                            alt="Cybersecurity"
+                        >
+
+                    </div>
+
+                    <div class="course-content">
+
+                        <span class="category">Cybersecurity</span>
+
+                        <h3>Cybersecurity & Ethical Hacking</h3>
+
+                        <p class="instructor">
+                            By Michael Anderson
+                        </p>
+
+                        <div class="course-meta">
+                            <span>⏱ 9 Weeks</span>
+                            <span>★ 4.8</span>
+                        </div>
+
+                        <div class="course-bottom">
+                            <strong>$55</strong>
+                            <button>Enroll Now</button>
+                        </div>
+
+                    </div>
+
+                </article>
+
+
+                <!-- COURSE 4 -->
+
+                <article class="course-card" data-category="Robotics">
+
+                    <div class="course-image">
+
+                        <span class="popular">POPULAR</span>
+
+                        <img
+                            src="https://images.unsplash.com/photo-1485827404703-89b55fcc595e?auto=format&fit=crop&w=800&q=80"
+                            alt="Robotics"
+                        >
+
+                    </div>
+
+                    <div class="course-content">
+
+                        <span class="category">Robotics</span>
+
+                        <h3>Robotics & Embedded Systems</h3>
+
+                        <p class="instructor">
+                            By Prof. James Wilson
+                        </p>
+
+                        <div class="course-meta">
+                            <span>⏱ 12 Weeks</span>
+                            <span>★ 4.9</span>
+                        </div>
+
+                        <div class="course-bottom">
+                            <strong>$69</strong>
+                            <button>Enroll Now</button>
+                        </div>
+
+                    </div>
+
+                </article>
+
+
+                <!-- COURSE 5 -->
+
+                <article class="course-card" data-category="Programming">
+
+                    <div class="course-image">
+
+                        <img
+                            src="https://images.unsplash.com/photo-1526379095098-d400fd0bf935?auto=format&fit=crop&w=800&q=80"
+                            alt="Python Programming"
+                        >
+
+                    </div>
+
+                    <div class="course-content">
+
+                        <span class="category">Programming</span>
+
+                        <h3>Python Programming Masterclass</h3>
+
+                        <p class="instructor">
+                            By Emma Thompson
+                        </p>
+
+                        <div class="course-meta">
+                            <span>⏱ 7 Weeks</span>
+                            <span>★ 4.8</span>
+                        </div>
+
+                        <div class="course-bottom">
+                            <strong>$45</strong>
+                            <button>Enroll Now</button>
+                        </div>
+
+                    </div>
+
+                </article>
+
+
+                <!-- COURSE 6 -->
+
+                <article class="course-card" data-category="AI">
+
+                    <div class="course-image">
+
+                        <img
+                            src="https://images.unsplash.com/photo-1620712943543-bcc4688e7485?auto=format&fit=crop&w=800&q=80"
+                            alt="Machine Learning"
+                        >
+
+                    </div>
+
+                    <div class="course-content">
+
+                        <span class="category">AI & ML</span>
+
+                        <h3>Machine Learning with Python</h3>
+
+                        <p class="instructor">
+                            By Dr. Robert Miller
+                        </p>
+
+                        <div class="course-meta">
+                            <span>⏱ 11 Weeks</span>
+                            <span>★ 4.9</span>
+                        </div>
+
+                        <div class="course-bottom">
+                            <strong>$65</strong>
+                            <button>Enroll Now</button>
+                        </div>
+
+                    </div>
+
+                </article>
+
+
+                <!-- COURSE 7 -->
+
+                <article class="course-card" data-category="Programming">
+
+                    <div class="course-image">
+
+                        <span class="popular">POPULAR</span>
+
+                        <img
+                            src="https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=800&q=80"
+                            alt="IoT"
+                        >
+
+                    </div>
+
+                    <div class="course-content">
+
+                        <span class="category">Programming</span>
+
+                        <h3>Internet of Things & Cloud</h3>
+
+                        <p class="instructor">
+                            By Alex Morgan
+                        </p>
+
+                        <div class="course-meta">
+                            <span>⏱ 8 Weeks</span>
+                            <span>★ 4.7</span>
+                        </div>
+
+                        <div class="course-bottom">
+                            <strong>$52</strong>
+                            <button>Enroll Now</button>
+                        </div>
+
+                    </div>
+
+                </article>
+
+
+                <!-- COURSE 8 -->
+
+                <article class="course-card" data-category="Cybersecurity">
+
+                    <div class="course-image">
+
+                        <img
+                            src="https://images.unsplash.com/photo-1563986768609-322da13575f3?auto=format&fit=crop&w=800&q=80"
+                            alt="Network Security"
+                        >
+
+                    </div>
+
+                    <div class="course-content">
+
+                        <span class="category">Cybersecurity</span>
+
+                        <h3>Network Security Fundamentals</h3>
+
+                        <p class="instructor">
+                            By Christopher Lee
+                        </p>
+
+                        <div class="course-meta">
+                            <span>⏱ 6 Weeks</span>
+                            <span>★ 4.8</span>
+                        </div>
+
+                        <div class="course-bottom">
+                            <strong>$39</strong>
+                            <button>Enroll Now</button>
+                        </div>
+
+                    </div>
+
+                </article>
+
+            </div>
+
+        </section>
+
+
+        <!-- ================= ABOUT ================= -->
+
+        <section id="about" class="about-section">
+
+            <div class="about-content">
+
+                <img
+                    src="https://images.unsplash.com/photo-1524178232363-1fb2b075b655?auto=format&fit=crop&w=600&q=80"
+                    alt="Online learning"
+                >
+
+                <span class="section-label">
+                    WHY LEARN WITH US
+                </span>
+
+                <h2>Build skills for the real world</h2>
+
+                <p>
+                    LearnHub provides structured online learning
+                    experiences designed to help students and
+                    professionals build practical technical skills.
+                </p>
+
+                <p>
+                    Our courses combine theory, practical projects,
+                    assessments and expert guidance to help learners
+                    move confidently from classroom concepts to
+                    real-world applications.
+                </p>
+
+                <div class="about-stats">
+
+                    <div>
+                        <strong>50K+</strong>
+                        <span>Learners</span>
+                    </div>
+
+                    <div>
+                        <strong>120+</strong>
+                        <span>Courses</span>
+                    </div>
+
+                    <div>
+                        <strong>95%</strong>
+                        <span>Completion</span>
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <!-- ================= FOOTER ================= -->
+
+    <footer>
+
+        <div class="footer-grid">
+
+            <div>
+                <h2>LearnHub</h2>
+                <p>
+                    Learn practical technology skills
+                    from anywhere.
+                </p>
+            </div>
+
+            <div>
+                <h4>Platform</h4>
+                <a href="#">Courses</a>
+                <a href="#">Instructors</a>
+                <a href="#">Pricing</a>
+            </div>
+
+            <div>
+                <h4>Support</h4>
+                <a href="#">Help Center</a>
+                <a href="#">Contact</a>
+                <a href="#">FAQ</a>
+            </div>
+
+        </div>
+
+        <div class="copyright">
+            © 2026 LearnHub. All Rights Reserved.
+        </div>
+
+    </footer>
+
+
+    <!-- ================= JAVASCRIPT ================= -->
+
+    <script>
+
+        const filters =
+            document.querySelectorAll(".filter");
+
+        const cards =
+            document.querySelectorAll(".course-card");
+
+        filters.forEach(filter => {
+
+            filter.addEventListener("click", () => {
+
+                filters.forEach(btn =>
+                    btn.classList.remove("active")
+                );
+
+                filter.classList.add("active");
+
+                const category =
+                    filter.dataset.category;
+
+                cards.forEach(card => {
+
+                    if (
+                        category === "all" ||
+                        card.dataset.category === category
+                    ) {
+                        card.style.display = "flex";
+                    } else {
+                        card.style.display = "none";
+                    }
+
+                });
+
+            });
+
+        });
+
+
+        function searchCourses() {
+
+            const search =
+                document
+                .getElementById("courseSearch")
+                .value
+                .toLowerCase();
+
+            cards.forEach(card => {
+
+                const title =
+                    card.querySelector("h3")
+                    .textContent
+                    .toLowerCase();
+
+                const category =
+                    card.dataset.category
+                    .toLowerCase();
+
+                if (
+                    title.includes(search) ||
+                    category.includes(search)
+                ) {
+                    card.style.display = "flex";
+                } else {
+                    card.style.display = "none";
+                }
+
+            });
+
+        }
+
+    </script>
+
+</body>
+</html>
